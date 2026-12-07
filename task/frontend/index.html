@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scoop — Sign In &amp; Register</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="auth-card">
+    <div class="auth-header">
+      <h1 id="auth-title">Welcome back</h1>
+      <p id="auth-subtitle">Sign in to your account.</p>
+    </div>
+
+    <!-- Pill Tab Switcher -->
+    <div class="tabs" role="tablist">
+      <button type="button" class="tab-btn active" id="tab-signin" data-target="signin-form">
+        Sign in
+      </button>
+      <button type="button" class="tab-btn" id="tab-register" data-target="register-form">
+        Create account
+      </button>
+    </div>
+
+    <!-- Status Alert Box -->
+    <div id="form-message" class="form-message hidden"></div>
+
+    <!-- Sign In Form -->
+    <form id="signin-form" class="auth-form active" novalidate>
+      <div class="form-group">
+        <label for="signin-email">Email address</label>
+        <input
+          type="email"
+          id="signin-email"
+          name="email"
+          placeholder="maya@company.com"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <div class="label-row">
+          <label for="signin-password">Password</label>
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="signin-password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          />
+          <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+            <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Sign in</button>
+    </form>
+
+    <!-- Create Account Form -->
+    <form id="register-form" class="auth-form" novalidate>
+      <div class="form-group">
+        <label for="register-name">Full name</label>
+        <input
+          type="text"
+          id="register-name"
+          name="name"
+          placeholder="Maya Lin"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="register-email">Email address</label>
+        <input
+          type="email"
+          id="register-email"
+          name="email"
+          placeholder="maya@company.com"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="register-password">Password</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="register-password"
+            name="password"
+            placeholder="Create a password"
+            minlength="8"
+            required
+          />
+          <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+            <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Create your account</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
